@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TCG meta reports</title><style>
+:root { --ink:#172033; --muted:#64748b; --line:#d7dee8; --panel:#f8fafc; --gain:#0f766e; --loss:#be123c; }
+body { margin:0; font:14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#fff; }
+main { max-width:1280px; margin:0 auto; padding:30px 24px 48px; }
+h1 { margin:0 0 8px; font-size:30px; } h2 { margin:30px 0 8px; font-size:20px; } h3 { margin:22px 0 8px; font-size:16px; }
+.dek, .note { color:var(--muted); } .dek { max-width:980px; margin:0 0 18px; } .note { font-size:12px; margin-top:12px; }
+nav { display:flex; flex-wrap:wrap; gap:6px 16px; margin:0 0 18px; padding-bottom:10px; border-bottom:1px solid var(--line); }
+nav a.here { color:var(--ink); text-decoration:underline; }
+.meta, .cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:22px 0 24px; }
+.metric, .explain { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:13px 14px; }
+.metric b { display:block; font-size:22px; margin-bottom:2px; } .metric span, .explain span { color:var(--muted); font-size:12px; }
+.explain b { display:block; margin-bottom:4px; }
+.band { border:1px solid var(--line); border-radius:8px; padding:14px; margin-top:12px; overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th, td { border-bottom:1px solid var(--line); padding:8px 7px; text-align:right; white-space:nowrap; vertical-align:top; }
+th:first-child, td:first-child, td.txt, th.txt { text-align:left; white-space:normal; }
+th { color:var(--muted); font-size:12px; background:var(--panel); }
+.gain { color:var(--gain); font-weight:700; } .loss { color:var(--loss); font-weight:700; }
+a { color:#155e75; font-weight:700; text-decoration:none; }
+.why { margin:0 0 12px; } .why small { color:var(--muted); display:block; }
+.warn { background:#fff7ed; border:1px solid #fed7aa; border-radius:8px; padding:10px 14px; margin:12px 0; }
+details { margin-top:6px; } summary { cursor:pointer; margin-top:30px; } summary h2 { display:inline; margin:0; }
+td.buy a { display:inline-block; margin-right:12px; padding:4px 0; }
+svg.trend { vertical-align:middle; } svg.trend polyline { fill:none; stroke-width:1.5; } .u { stroke:#7c3aed; fill:#7c3aed; } .p { stroke:#ca8a04; fill:#ca8a04; } polyline.u, polyline.p { fill:none; }
+.key { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:5px; } .key.u { background:#7c3aed; } .key.p { background:#ca8a04; }
+.stale { background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:10px 14px; margin:12px 0; }
+footer.note { overflow-wrap:anywhere; }
+@media (max-width:800px) { main{padding:22px 14px 34px;} .meta,.cards{grid-template-columns:repeat(2,minmax(0,1fr));} h1{font-size:24px;} }
+@media (max-width:480px) { .meta,.cards{grid-template-columns:1fr;} }
+</style></head><body><main>
+<h1>TCG meta reports</h1>
+<p class="dek">Cards moving or in demand for play in each game, refreshed daily. Tap a game for the full report.</p>
+<details open><summary><h2><a href="pokemon/index.html">Pokémon</a></h2></summary>
+
+<p class="note">Report 2026-12-05. Decklists: <a href="https://play.limitlesstcg.com" rel="noopener noreferrer">Limitless Play API</a>.</p>
+<div class="band"><table><thead><tr><th>In demand</th><th>Set</th><th>#</th><th>Usage change</th><th>Market</th></tr></thead><tbody><tr><td class="txt">Judge</td><td>POR</td><td>76</td><td class="gain">+10.2 pp</td><td>$0.15</td></tr><tr><td class="txt">Gravity Mountain</td><td>SSP</td><td>177</td><td class="gain">+7.6 pp</td><td>$0.27</td></tr><tr><td class="txt">Black Belt&#39;s Training</td><td>JTG</td><td>143</td><td class="gain">+6.2 pp</td><td>$0.32</td></tr><tr><td class="txt">Secret Box</td><td>TWM</td><td>163</td><td class="gain">+5.0 pp</td><td>$4.75</td></tr><tr><td class="txt">Fezandipiti ex</td><td>ASC</td><td>142</td><td class="gain">+4.6 pp</td><td>$3.43</td></tr></tbody></table></div>
+</details>
+<details open><summary><h2><a href="one-piece/index.html">One Piece</a></h2></summary>
+
+<p class="note">Report 2026-12-05. Decklists: <a href="https://play.limitlesstcg.com" rel="noopener noreferrer">Limitless Play API</a>.</p>
+<div class="band"><table><thead><tr><th>In demand</th><th>Set</th><th>#</th><th>Usage change</th><th>Market</th></tr></thead><tbody><tr><td class="txt">Roronoa Zoro</td><td>EB04</td><td>EB04-007</td><td class="gain">+11.5 pp</td><td>$19.31</td></tr><tr><td class="txt">Mamaragan</td><td>OP15</td><td>OP15-078</td><td class="gain">+10.7 pp</td><td>$34.42</td></tr><tr><td class="txt">Nami</td><td>OP01</td><td>OP01-016</td><td class="gain">+10.5 pp</td><td>$2.59</td></tr><tr><td class="txt">Thousand Sunny</td><td>ST31</td><td>ST31-005</td><td class="gain">+10.2 pp</td><td>$11.53</td></tr><tr><td class="txt">Nami</td><td>EB02</td><td>EB02-017</td><td class="gain">+8.2 pp</td><td>$22.93</td></tr></tbody></table></div>
+</details>
+<details open><summary><h2><a href="riftbound/index.html">Riftbound</a></h2></summary>
+
+<p class="note">Report 2026-12-05. <a href="https://topdeck.gg" rel="noopener noreferrer">Data provided by TopDeck.gg</a>.</p>
+<div class="band"><table><thead><tr><th>In demand</th><th>Set</th><th>#</th><th>Usage change</th><th>Market</th></tr></thead><tbody><tr><td class="txt">Back Off</td><td>UNL</td><td>042</td><td class="gain">+11.7 pp</td><td>$0.26</td></tr><tr><td class="txt">Ravenbloom Student</td><td>OGN</td><td>103</td><td class="gain">+10.7 pp</td><td>$0.24</td></tr><tr><td class="txt">Sprite Fountain</td><td>UNL</td><td>078</td><td class="gain">+10.3 pp</td><td>$6.05</td></tr><tr><td class="txt">Kai&#39;Sa, Survivor</td><td>OGN</td><td>039</td><td class="gain">+10.1 pp</td><td>$55.19</td></tr><tr><td class="txt">Vi, Peacekeeper</td><td>UNL</td><td>176</td><td class="gain">+9.1 pp</td><td>$2.91</td></tr></tbody></table></div></details>
+<footer class="note">Prices: <a href="https://tcgcsv.com" rel="noopener noreferrer">TCGCSV</a> (TCGPlayer data).</footer>
+</main></body></html>
